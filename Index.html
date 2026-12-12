@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glowmakeup · Enlaces</title>
+<meta name="claude:search" content="Página de enlaces de Glowmakeup, un emprendimiento de maquillaje original en Guatemala. Tiene tres opciones: ir al catálogo en línea, abrir el Instagram y ver la cuenta de Banrural para pagar por transferencia. Estilo rosado y elegante, pensada para el celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf3f4;--surface:#fff;--ink:#4f3228;--muted:#8a6b62;--rose:#e9a9b3;--rose-d:#c9707e;--tint:#f8dde1;--line:#ecd3d7;--on-rose:#4f3228;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1b1d;--surface:#38252a;--ink:#f6e4e6;--muted:#c9a7ad;--rose:#d98c99;--rose-d:#f0a9b5;--tint:#472f35;--line:#553a41;--on-rose:#2a1b1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1b1d;--surface:#38252a;--ink:#f6e4e6;--muted:#c9a7ad;--rose:#d98c99;--rose-d:#f0a9b5;--tint:#472f35;--line:#553a41;--on-rose:#2a1b1d;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{height:100%}
+body{margin:0;min-height:100%;background:var(--bg) radial-gradient(120% 60% at 50% 0,var(--tint),transparent 70%) no-repeat;color:var(--ink);font:400 16px/1.5 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+button,a{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rose-d);outline-offset:3px}
+.wrap{max-width:440px;margin:0 auto;padding:40px 20px 40px}
+header{text-align:center;margin-bottom:26px}
+h1{font:600 clamp(52px,16vw,72px)/.95 var(--serif);margin:0}
+header p{margin:10px 0 0;color:var(--muted)}
+.badge{display:inline-block;margin-top:14px;padding:5px 14px;border:1.5px solid var(--rose-d);border-radius:999px;color:var(--rose-d);font-weight:700;font-size:13.5px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:16px 18px;background:var(--surface);border:1.5px solid var(--line);border-radius:20px;text-decoration:none;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s}
+.opt:hover{border-color:var(--rose-d)}.opt:active{transform:scale(.98)}
+.ico{flex:none;width:48px;height:48px;border-radius:14px;background:var(--tint);display:grid;place-items:center;font-size:24px}
+.opt b{display:block;font:600 23px/1.1 var(--serif)}
+.opt small{display:block;color:var(--muted);font-size:14px}
+.go{margin-left:auto;font-size:22px;color:var(--rose-d)}
+.opt[aria-expanded="true"] .go{transform:rotate(90deg)}
+#pay{display:none;margin:2px 0 12px}
+#pay.open{display:block}
+.bank{position:relative;overflow:hidden;border-radius:22px;padding:20px 20px 18px;color:#4f3228;background:linear-gradient(135deg,#fbe4e8,#e9a9b3 70%,#e08e9b);box-shadow:0 14px 34px rgba(150,70,85,.28)}
+.bank::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.28)}
+.btop{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.bname{font:700 26px var(--serif);letter-spacing:.03em}
+.chip{width:42px;height:32px;border-radius:7px;background:linear-gradient(135deg,#f3dba5,#d8b46a);box-shadow:inset 0 0 0 1px rgba(79,50,40,.25)}
+.num{position:relative;z-index:1;margin:22px 0 16px;font:700 clamp(26px,8.2vw,34px)/1 var(--sans);letter-spacing:.09em;word-break:break-all}
+.bx{display:flex;justify-content:space-between;gap:12px;position:relative;z-index:1;font-weight:700}
+.bx small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.copy{display:block;width:100%;margin-top:12px;padding:14px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+.hint{margin:12px 4px 0;color:var(--muted);font-size:14px;text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:20;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13.5px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><div class="wrap">
+<header><h1>Glowmakeup</h1><p>Maquillaje y cuidado de labios</p><span class="badge">Productos 100% originales</span></header>
+
+<a class="opt" id="store" href="#" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">🛍️</span><span><b>Ver catálogo</b><small>Elige tus productos y arma tu pedido</small></span><span class="go" aria-hidden="true">›</span></a>
+<a class="opt" id="ig" href="#" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">📸</span><span><b>Instagram</b><small id="igt">@glow_makeupgt</small></span><span class="go" aria-hidden="true">›</span></a>
+<button class="opt" id="payBtn" aria-expanded="false" aria-controls="pay"><span class="ico" aria-hidden="true">💳</span><span><b>Pagar por transferencia</b><small>Cuenta Banrural</small></span><span class="go" aria-hidden="true">›</span></button>
+
+<section id="pay" aria-label="Datos para transferencia">
+<div class="bank">
+<div class="btop"><span class="bname">Banrural</span><span class="chip" aria-hidden="true"></span></div>
+<div class="num" id="acc">3077039964</div>
+<div class="bx"><div><small>Nombre</small>Libni Gonzalez</div><div style="text-align:right"><small>Cuenta</small>Monetaria · GTQ</div></div>
+</div>
+<button class="copy" id="copy">Copiar número de cuenta</button>
+<p class="hint">Después de transferir, manda tu comprobante por mensaje privado a <b id="igh">@glow_makeupgt</b>.</p>
+</section>
+
+<footer>Gracias por visitarnos ✨</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+var STORE_URL="https://glowmakeupgt.vercel.app/"; // link de tu tienda
+var INSTAGRAM="glow_makeupgt";
+function $(i){return document.getElementById(i)}
+$("store").href=STORE_URL;$("ig").href="https://instagram.com/"+INSTAGRAM;
+$("igt").textContent="@"+INSTAGRAM;$("igh").textContent="@"+INSTAGRAM;
+$("payBtn").onclick=function(){var o=$("pay").classList.toggle("open");this.setAttribute("aria-expanded",o);if(o)setTimeout(function(){$("pay").scrollIntoView({behavior:"smooth",block:"nearest"})},50)};
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("show")},2600)}
+function fb(m,cb){var ok=false;try{var t=document.createElement("textarea");t.value=m;t.setAttribute("readonly","");t.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(t);t.select();t.setSelectionRange(0,99999);ok=document.execCommand("copy");document.body.removeChild(t)}catch(e){}cb(ok)}
+$("copy").onclick=function(){var m=$("acc").textContent.trim();
+ var done=function(ok){toast(ok?"¡Número de cuenta copiado!":"No se pudo copiar: mantén presionado el número para copiarlo")};
+ try{navigator.clipboard.writeText(m).then(function(){done(true)},function(){fb(m,done)})}catch(e){fb(m,done)}};
+</script></body></html>
